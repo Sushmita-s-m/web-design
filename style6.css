@@ -1,0 +1,78 @@
+.contact{
+   /* background-image: url(photo2.jpg);
+   background-size: cover; */
+   background-image: url(photo4.avif);
+   background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+.contact h2{
+    color: gold;
+    font-size: 35px;
+}
+.contact-info{
+    margin: 20px;
+    line-height: 2;
+}
+.contact form{
+    max-width: 500px;
+    margin: auto;
+}
+.contact input,
+.contact textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid gold;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.contact button{
+    background-color: gold;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.contact button:hover{
+    background-color: orange;
+}
+nav{
+    background-color: #080808;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    flex-wrap: wrap;
+   }
+   nav h2{
+    color: #ffc107;
+    font-family: Georgia,  serif;
+    font-style: italic;
+   }
+   nav a{
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+   }
+   nav a:hover,
+   .active{
+    background-color: #ffc107;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+   }
+   .links{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+   }
+   .btn{
+    background-color: #ffc107;
+    border-radius: 15px;
+   }
+   footer{
+    text-align: right;
+   }
+   

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Bites-Gallery</title>
+     <meta name="viewport" content="width=device-width,initial-scale=1">
+     <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <nav>
+        <h2>👑Rayal Bites</h2>
+        <div class="links">
+            <a href="index.html">Home</a>
+             <a href="menu.html">Menu</a>
+             <a href="about.html">About Us</a>
+             <a href="gallery.html" class="bite">Gallery</a>
+             <a href="service.html">Services</a>
+             <a href="reservation.html">Reservation</a>
+             <a href="contact.html">Contact</a>   
+        </div>
+    </nav>
+    <section gallery-page>
+        <h1 style="text-align: center; color: gold;">Our Gallery</h1>
+        <p style="text-align: center; ">A feast for your eyes</p>
+        <div class="gallery-grid">
+            <div class="food-item" onclick="ShowFood('Pizza','₹250')">
+                <img src="https://storage.googleapis.com/shy-pub/301880/ChatGPTImageJul29202603_08_43PM-1785317940839.png" alt="Pizza">
+            </div>
+            <div class="food-item" onclick="ShowFood('Burger','₹150')">
+                <img src="https://img.magnific.com/free-psd/juicy-cheeseburger-with-crispy-french-fries_191095-86328.jpg?semt=ais_hybrid&w=740&q=80" alt="Burger">
+            </div>
+               <div class="food-item" onclick="ShowFood('Pasta','₹150')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Du39Coztmc4zlSJGok0bOuulRxjslHiPcV6eGVLbig&s=10" alt="Pasta">
+            </div>
+
+
+            <div class="food-item" onclick="ShowFood('Cake','₹500')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT1-ITrsnmShbj_kDotGo2P42im9dDLghE5bzavssnUw&s=10" alt="Cake">
+            </div>
+            <div class="food-item" onclick="ShowFood('Coffee','₹150')">
+               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfXgscfmAgVZdy6_OveIpriTuCUZfCEEs0CaKy5Ixl4Q&s=10" alt="Coffee">
+            </div>
+           <div class="food-item" onclick="ShowFood('Salad','₹250')">
+               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ppmtJLIOcZ3NfYCHKdN95SqMDohvQ5NJDEzTEvNitA&s=10" alt="Salad">
+            </div>
+
+
+            <div class="food-item" onclick="ShowFood('Ice-Cream','₹150')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2DAlMifCvxuc1U6bVwChFJB8bCK7DDZVv4PPlHrHPrQ&s=10" alt="">
+             </div>
+            <div class="food-item" onclick="ShowFood('Gobi Manchuri','₹200')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Bqqlx-Uve2dyvno64RzZurN_M5o3pXMkuTu5WukTTQ&s=10" alt="">
+              </div>
+            <div class="food-item" onclick="ShowFood('Pani Puri','₹100')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS319Bcg4GI5jZTk2JOfMqikYCjNgdo-TW48XNcLtcBzg&s=10" alt="">
+             </div>
+
+            <div class="food-item" onclick="ShowFood('Noodles','₹350')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYG8Xgnwsovn07WBRcMOUByE7JxiL60CzMZTJl_dP7Vg&s=10" alt="">
+                </div>
+            <div class="food-item" onclick="ShowFood('Sandwich','₹150')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX2vkOQnJtmFgUHwZg2HTURX6EL4kjLelFyLg-ddrEyA&s=10" alt="">
+             </div>
+            <div class="food-item" onclick="ShowFood('Soup','₹300')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkq47WDLvd2dwEWxHG_2zkLygxaJg9jFeZfTpS9VzYBw&s=10" alt="">
+               </div>
+
+            <div class="food-item" onclick="ShowFood('Gulab Jamun','₹200')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgWW0kV22NQ78-1YhY6AZn4BV4zj0IG-zoAi1ywTmtTA&s=10" alt="">
+            </div>
+            <div class="food-item" onclick="ShowFood('Rasa Gulla','₹400')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiRduGXQwQQ4YbXbv2vZpUbX3eiPZuxDEjJe_yLsTj6A&s=10" alt="">
+               </div>
+            <div class="food-item" onclick="ShowFood('bela Puri','₹150')">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy-evzClpShUaGeo6J5BaGnUl-1Ev2ruC4JPzupJ-eFBhIIEwZWlh0GiyI&s=10" alt="">
+            </div>
+        </div>
+    </section>
+    <div id="foodPopup" class="popup">
+        <div class="popup-content">
+            <span onclick="closeFood()" class="close">*</span>
+            <h2 id="foodName"></h2>
+            <h3 id="foodPrice"></h3>
+            <button onclick="closeFood()">OK</button>
+        </div>
+    </div>
+    <div id="successPopup" class="popup">
+        <div class="popup-content">
+            <h2 style="color: lightgreen;">✓ Order Successful!</h2>
+            <p>Thank You for ordering from Royal Bites</p>
+            <button onclick="closeSuccess()">Done</button>
+        </div>
+    </div>
+    <script>
+        function ShowFood(name,price){
+            document.getElementById("foodName").innerHTML=name;
+            document.getElementById("foodPrice").innerHTML=price;
+            document.getElementById("foodPopup").style.display="flex";
+        }
+        function closeFood(){
+            document.getElementById("foodPopup").style.display="none";
+        }
+        function palceOredr(){
+            document.getElementById("foodPopup").style.display="none";
+            document.getElementById("successPopup").style.display="flex";
+        }
+        function closeSuccess(){
+            document.getElementById("successPopup").style.display="none";
+        }
+        
+    </script>
+    <footer>
+        <p>@Copy;2026 Royal Bites Restaurant</p>
+    </footer>
+</body>
+</html>
